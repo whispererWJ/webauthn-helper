@@ -1,0 +1,94 @@
+{
+  "name": "@whisperer07/webauthn-helper",
+  "version": "1.0.0",
+  "description": "A framework-agnostic WebAuthn helper library with Vue3 example.",
+  "type": "module",
+  "main": "dist/index.cjs",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "build:lib": "vite build --mode lib",
+    "test": "vitest run",
+    "test:ui": "vitest --ui",
+    "test:coverage": "vitest --coverage",
+    "test:e2e": "vitest run --config vitest.e2e.config.ts",
+    "lint": "eslint . --ext .ts,.vue,.tsx,.js,.jsx --fix",
+    "format": "prettier --write .",
+    "prepublishOnly": "npm run build:lib",
+    "preversion": "npm run lint && npm run test",
+    "postversion": "git push && git push --tags",
+    "clean": "rm -rf dist node_modules package-lock.json",
+    "type-check": "vue-tsc --noEmit",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "webauthn",
+    "authentication",
+    "passkey",
+    "fido2",
+    "vue3",
+    "typescript"
+  ],
+  "author": {
+    "name": "whispererWJ",
+    "email": "whisperer07@foxmail.com",
+    "url": "https://github.com/whispererWJ"
+  },
+  "license": "MIT",
+  "peerDependencies": {
+    "vue": "^3.4.0"
+  },
+  "peerDependenciesMeta": {
+    "vue": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.2",
+    "@vitejs/plugin-vue": "^5.0.4",
+    "@vitest/coverage-v8": "^1.6.0",
+    "@vitest/ui": "^1.6.0",
+    "@vue/test-utils": "^2.4.6",
+    "autoprefixer": "^10.4.19",
+    "happy-dom": "^14.12.3",
+    "postcss": "^8.4.38",
+    "prettier": "^3.3.2",
+    "puppeteer": "^22.11.2",
+    "tailwindcss": "^3.4.4",
+    "typescript": "^5.5.2",
+    "vite": "^5.3.1",
+    "vite-plugin-dts": "^3.9.1",
+    "vitest": "^1.6.0",
+    "vue": "^3.4.27",
+    "vue-tsc": "^2.0.21"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/whispererWJ/webauthn-helper.git"
+  },
+  "bugs": {
+    "url": "https://github.com/whispererWJ/webauthn-helper/issues"
+  },
+  "homepage": "https://github.com/whispererWJ/webauthn-helper#readme",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
+}

@@ -1,0 +1,37 @@
+# Source and tests
+lib/
+e2e/
+*.test.ts
+*.spec.ts
+
+# Build configs
+vite.config.ts
+vitest.config.ts
+vitest.e2e.config.ts
+tsconfig.json
+postcss.config.js
+tailwind.config.js
+
+# Example application
+example/
+
+# Development files
+.gitignore
+.npmrc
+.github/
+.ai/
+
+# Logs and caches
+*.log
+.cache/
+.eslintcache
+
+# Coverage reports
+coverage/
+.nyc_output/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
